@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoElite - Премиальный автосалон</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка с видео -->
+    <header class="header">
+        <div class="video-background">
+            <video autoplay muted loop playsinline>
+                <source src="assets/video/large-vecteezy_selective-focus-on-a-car-male-customer-talking-to-auto_33116350_x-large.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <!-- Навигация -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo">
+                    <h1>AutoElite</h1>
+                    <p>Премиальный автосалон с 2010 года</p>
+                </div>
+                
+                <!-- Десктопное меню -->
+                <ul class="nav-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li class="dropdown">
+                        <a href="#catalog">Каталог <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#porsche">Porsche</a></li>
+                            <li><a href="#mercedes">Mercedes-Benz</a></li>
+                            <li><a href="#bmw">BMW</a></li>
+                            <li><a href="#audi">Audi</a></li>
+                            <li><a href="#lexus">Lexus</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                    <li><button class="btn-contact" id="contactBtn">Связь с нами</button></li>
+                </ul>
+                
+                <!-- Мобильное меню -->
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Мобильное меню (скрытое) -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <h2>AutoElite</h2>
+                <button class="close-menu" id="closeMenuBtn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <ul class="mobile-nav">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+                <li><button class="btn-contact-mobile" id="contactBtnMobile">Связь с нами</button></li>
+            </ul>
+        </div>
+        
+        <!-- Герой-секция -->
+        <div class="hero">
+            <div class="container">
+                <h2>Эксклюзивные автомобили премиум-класса</h2>
+                <p>Подберем идеальный автомобиль по вашим требованиям</p>
+                <a href="#catalog" class="btn-hero">Смотреть каталог</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+<!-- Популярные модели (слайдер) -->
+<section class="popular-models" id="catalog">
+    <div class="container">
+        <h2 class="section-title">Популярные модели</h2>
+        <p class="section-subtitle">Автомобили, которые выбирают наши клиенты</p>
+        
+        <div class="slider-container">
+            <div class="slider">
+                <!-- Слайд 1 - Porsche Panamera -->
+                <div class="slide active">
+                    <div class="slide-image">
+                        <img src="https://i.pinimg.com/1200x/b9/ea/01/b9ea017e55f040aea05079c907258b35.jpg" alt="Porsche Panamera" class="car-image">
+                        <div class="car-model-badge">Porsche</div>
+                    </div>
+                    <div class="slide-content">
+                        <h3>Porsche Panamera</h3>
+                        <p class="slide-description">Спортивная элегантность и мощность</p>
+                        <p class="slide-price">от 9 500 000 ₽</p>
+                        <a href="#form" class="btn-order">Заказать</a>
+                    </div>
+                </div>
+                
+                <!-- Слайд 2 - Mercedes-Benz S-Class -->
+                <div class="slide">
+                    <div class="slide-image">
+                        <img src="https://i.pinimg.com/1200x/5d/74/97/5d749788759bc112b30f99158c4a2b87.jpg" alt="Mercedes-Benz S-Class" class="car-image">
+                        <div class="car-model-badge">Mercedes-Benz</div>
+                    </div>
+                    <div class="slide-content">
+                        <h3>Mercedes-Benz S-Class</h3>
+                        <p class="slide-description">Роскошь и инновации</p>
+                        <p class="slide-price">от 12 000 000 ₽</p>
+                        <a href="#form" class="btn-order">Заказать</a>
+                    </div>
+                </div>
+                
+                <!-- Слайд 3 - BMW 7 Series -->
+                <div class="slide">
+                    <div class="slide-image">
+                        <img src="https://i.pinimg.com/1200x/20/cc/3b/20cc3b1b0ec4220d4d4e35e73de480c9.jpg" alt="BMW 7 Series" class="car-image">
+                        <div class="car-model-badge">BMW</div>
+                    </div>
+                    <div class="slide-content">
+                        <h3>BMW 7 Series</h3>
+                        <p class="slide-description">Динамика и комфорт</p>
+                        <p class="slide-price">от 8 900 000 ₽</p>
+                        <a href="#form" class="btn-order">Заказать</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Кнопки навигации слайдера -->
+            <button class="slider-btn prev-btn" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            <!-- Индикаторы слайдов -->
+            <div class="slider-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Наши услуги -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <p class="section-subtitle">Полный комплекс услуг для вашего комфорта</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-car service-icon"></i>
+                        <h3>Продажа новых авто</h3>
+                        <p>Широкий выбор новых автомобилей премиум-класса от официальных дилеров</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-credit-card service-icon"></i>
+                        <h3>Кредитование</h3>
+                        <p>Выгодные программы кредитования и лизинга от партнерских банков</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-exchange-alt service-icon"></i>
+                        <h3>Трейд-ин</h3>
+                        <p>Выгодный обмен вашего автомобиля на новую модель с доплатой</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-search service-icon"></i>
+                        <h3>Поиск авто</h3>
+                        <p>Поиск и доставка автомобилей по индивидуальным требованиям</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-tools service-icon"></i>
+                        <h3>Сервисное обслуживание</h3>
+                        <p>Полное ТО и ремонт автомобилей в собственном сервисном центре</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <i class="fas fa-spray-can service-icon"></i>
+                        <h3>Детейлинг</h3>
+                        <p>Премиум-уход за автомобилем: химчистка, полировка, защитные покрытия</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контактная форма -->
+        <section class="contact-form-section" id="form">
+            <div class="container">
+                <h2 class="section-title">Оставить заявку</h2>
+                <p class="section-subtitle">Мы перезвоним вам в течение 15 минут</p>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Имя *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Телефон *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="car">Интересующий автомобиль</label>
+                        <select id="car" name="car">
+                            <option value="">Выберите модель</option>
+                            <option value="porsche-panamera">Porsche Panamera</option>
+                            <option value="mercedes-s-class">Mercedes-Benz S-Class</option>
+                            <option value="bmw-7-series">BMW 7 Series</option>
+                            <option value="audi-a8">Audi A8</option>
+                            <option value="lexus-ls">Lexus LS</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Ваши пожелания и вопросы..."></textarea>
+                    </div>
+                    
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <label for="privacy">Согласен на обработку персональных данных</label>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        <span>Отправить заявку</span>
+                        <div class="spinner hidden" id="spinner"></div>
+                    </button>
+                    
+                    <div id="formMessage" class="form-message hidden"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Футер -->
+        <footer class="footer" id="contacts">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <h3>AutoElite</h3>
+                        <p>Премиальный автосалон с 2010 года</p>
+                        <p>Москва, ул. Автозаводская, 25</p>
+                        <p>+7 (495) 123-45-67</p>
+                        <p>info@autoelite.ru</p>
+                    </div>
+                    
+                    <div class="footer-hours">
+                        <h4>Часы работы</h4>
+                        <p>Пн-Пт: 9:00 - 21:00</p>
+                        <p>Сб: 10:00 - 20:00</p>
+                        <p>Вс: 10:00 - 18:00</p>
+                    </div>
+                    
+                    <div class="footer-social">
+                        <h4>Мы в соцсетях</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-vk"></i></a>
+                            <a href="#"><i class="fab fa-telegram"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2023 AutoElite. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Модальное окно для формы -->
+    <div class="modal-overlay hidden" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 class="modal-title">Связь с нами</h2>
+            <!-- Форма будет вставлена здесь через JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="mobile-menu.js"></script>
+    <script src="form-handler.js"></script>
+</body>
+</html>
